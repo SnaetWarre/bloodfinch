@@ -11,10 +11,15 @@ $ ./bloodfinch
 scanning your computer...
 
   machine ID      none of my business
-  serial number   none of my business
-  graphics card   nice, probably
-  antivirus       didn't look
   VPN             good for you
+  serial number   also none of my business
+  graphics card   nice, probably
+  memory          forgot
+  disk            it's full, isn't it
+  antivirus       should've caught Claude
+  country         Earth
+  time zone       too late to say sorry
+  work laptop     tell your boss I said hi
   TPM key         who the fuck asks for that
   sent to         nobody
 

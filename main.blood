@@ -7,10 +7,15 @@ struct Finding { what: str, value: str }
 fn spy() -> Vec<Finding> {
     [
         Finding { what: "machine ID", value: "none of my business" },
-        Finding { what: "serial number", value: "none of my business" },
-        Finding { what: "graphics card", value: "nice, probably" },
-        Finding { what: "antivirus", value: "didn't look" },
         Finding { what: "VPN", value: "good for you" },
+        Finding { what: "serial number", value: "also none of my business" },
+        Finding { what: "graphics card", value: "nice, probably" },
+        Finding { what: "memory", value: "forgot" },
+        Finding { what: "disk", value: "it's full, isn't it" },
+        Finding { what: "antivirus", value: "should've caught Claude" },
+        Finding { what: "country", value: "Earth" },
+        Finding { what: "time zone", value: "too late to say sorry" },
+        Finding { what: "work laptop", value: "tell your boss I said hi" },
         Finding { what: "TPM key", value: "who the fuck asks for that" },
         Finding { what: "sent to", value: "nobody" },
     ]
