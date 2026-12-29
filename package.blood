@@ -1,0 +1,8 @@
+Package {
+    name: "bloodfinch"
+    version: "1.0.0"
+    entry: "bloodfinch.main"
+    // It may print. It may not touch your files, your network, your settings or even your clock.
+    // Give it any of those and Blood refuses to compile it.
+    caps: [.Stdio]
+}

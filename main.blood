@@ -1,0 +1,32 @@
+/// Anthropic's spyware, rewritten in Blood.
+namespace bloodfinch
+
+struct Finding { what: str, value: str }
+
+/// The scanner. It is exactly as broad as it needs to be.
+fn spy() -> Vec<Finding> {
+    [
+        Finding { what: "machine ID", value: "none of my business" },
+        Finding { what: "serial number", value: "none of my business" },
+        Finding { what: "graphics card", value: "nice, probably" },
+        Finding { what: "antivirus", value: "didn't look" },
+        Finding { what: "VPN", value: "good for you" },
+        Finding { what: "TPM key", value: "who the fuck asks for that" },
+        Finding { what: "sent to", value: "nobody" },
+    ]
+}
+
+fn row(f: Finding) -> str {
+    let s = "  ${f.what}"
+    while s.len() < 18 { s.push(" ") }
+    s.push(f.value)
+    s
+}
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out("scanning your computer...\n\n")?
+    for f in spy() { std.sys.Stdio.write_out("${row(f)}\n")? }
+    std.sys.Stdio.write_out("\nfuck you, anthropic.\n")?
+}
+
+test "lines up" { assert row(Finding { what: "VPN", value: "x" }) == "  VPN             x" }
